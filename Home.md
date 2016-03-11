@@ -1,4 +1,4 @@
-港城卫士是一款支持iOS/Android平台的信息交流应用。查看[[项目进展日志|Progress]]和[[讨论记录|Discussion]]
+港城卫士是一款支持iOS/Android平台的信息交流应用。查看[[项目开发纪要|Minutes]]
 
 ### 开发所用技术
 

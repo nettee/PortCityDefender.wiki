@@ -5,7 +5,7 @@
 [1]: http://www.css88.com/archives/5361
 [2]: http://alloyteam.github.io/JX/doc/specification/google-javascript.xml
 
-参考文档：
+参考资料：
 
 + [JavaScript严格模式详解](http://www.ruanyifeng.com/blog/2013/01/javascript_strict_mode.html)
 

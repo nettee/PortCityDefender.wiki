@@ -1,4 +1,4 @@
-港城卫士是一款支持iOS/Android平台的信息交流应用。查看[[项目开发纪要|Minutes]]
+港城卫士是一款支持iOS/Android平台的信息交流应用。
 
 ### 开发所用技术
 
@@ -11,4 +11,12 @@
 + [William Liu](https://github.com/nettee)
 + [Princess Zhang](https://github.com/penguinfirst)
 + [Nora Li](https://github.com/NoraLigithub)
+
+### 开发过程
+
+查看[[项目开发纪要|Minutes]]
+
+### 质量保障方案
+
+查看[[编码规范|Code Standards]]
 
